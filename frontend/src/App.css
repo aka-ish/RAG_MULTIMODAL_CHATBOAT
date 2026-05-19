@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+}
+
+.app {
+
+  min-height: 100vh;
+
+  padding: 20px;
+
+  transition: 0.3s;
+}
+
+
+/* DARK MODE */
+
+.dark {
+
+  background: #0f172a;
+
+  color: white;
+}
+
+
+/* LIGHT MODE */
+
+.light {
+
+  background: #f4f7fb;
+
+  color: black;
+}
+
+
+/* HEADER */
+
+.header {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  position: relative;
+
+  margin-bottom: 30px;
+}
+
+.header h1 {
+
+  font-size: 40px;
+
+  font-weight: bold;
+}
+
+.theme-btn {
+
+  position: absolute;
+
+  right: 0;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+
+/* UPLOAD BAR */
+
+.upload-bar {
+
+  display: flex;
+
+  gap: 15px;
+
+  justify-content: center;
+
+  margin-bottom: 30px;
+}
+
+.upload-bar button {
+
+  padding: 10px 20px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  background: #7c3aed;
+
+  color: white;
+}
+
+
+/* DASHBOARD */
+
+.dashboard {
+
+  display: grid;
+
+  grid-template-columns: 1fr 1.3fr 1fr;
+
+  gap: 20px;
+}
+
+
+/* PANELS */
+
+.panel {
+
+  border-radius: 20px;
+
+  padding: 20px;
+
+  backdrop-filter: blur(10px);
+
+  height: 75vh;
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+.dark .panel {
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.light .panel {
+
+  background: white;
+
+  border: 1px solid #ddd;
+}
+
+
+/* HEADINGS */
+
+.panel h2 {
+
+  margin-bottom: 20px;
+}
+
+
+/* SCROLLABLE BOX */
+
+.scroll-box {
+
+  overflow-y: auto;
+
+  flex: 1;
+
+  padding-right: 10px;
+}
+
+
+/* SUMMARY TEXT */
+
+.scroll-box pre {
+
+  white-space: pre-wrap;
+
+  line-height: 1.6;
+}
+
+
+/* QUESTION BOX */
+
+.question-box {
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+.question-box input {
+
+  flex: 1;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  outline: none;
+
+  font-size: 16px;
+}
+
+.question-box button {
+
+  padding: 12px 20px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #7c3aed;
+
+  color: white;
+
+  cursor: pointer;
+}
+
+
+/* ANSWER BOX */
+
+.answer-box {
+
+  min-height: 300px;
+}
+
+
+/* MEDIA */
+
+audio,
+video {
+
+  width: 100%;
+
+  border-radius: 15px;
+
+  margin-top: 20px;
+}
+
+
+/* PLAY BUTTON */
+
+.play-btn {
+
+  margin-top: 20px;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #7c3aed;
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+
+  .dashboard {
+
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+
+    height: auto;
+  }
+}

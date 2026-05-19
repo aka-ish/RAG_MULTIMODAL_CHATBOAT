@@ -1,0 +1,11 @@
+# Ignore these folders when building Docker image
+
+# Node modules (will be installed fresh inside container)
+node_modules/
+
+# Build output
+build/
+
+# Environment files
+.env
+.env.local
